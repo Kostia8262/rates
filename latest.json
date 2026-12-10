@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T01:04:40+00:00",
+  "updated_at": "2026-12-10T19:49:00+00:00",
   "base": "USD",
   "fx": {
     "er_api": {
@@ -12,54 +12,54 @@
         "RUB": 82.686263
       },
       "stale": false,
-      "fetched_at": "2026-12-10T01:04:40+00:00"
+      "fetched_at": "2026-12-10T19:49:00+00:00"
     },
     "nbu": {
       "source": "bank.gov.ua",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "uah_per": {
-        "USD": 45.153,
-        "EUR": 49.0733
+        "USD": 45.2543,
+        "EUR": 49.1597
       },
       "stale": false,
-      "fetched_at": "2026-12-10T01:04:40+00:00"
+      "fetched_at": "2026-12-10T19:49:00+00:00"
     },
     "monobank": {
       "source": "api.monobank.ua",
-      "as_of": "2026-12-09T22:10:06+00:00",
+      "as_of": "2026-12-10T17:21:13+00:00",
       "uah_per": {
         "USD": {
           "buy": 45.06,
           "sell": 45.4401
         },
         "EUR": {
-          "buy": 48.95,
-          "sell": 49.6993
+          "buy": 48.88,
+          "sell": 49.4805
         }
       },
       "stale": false,
-      "fetched_at": "2026-12-10T01:04:40+00:00"
+      "fetched_at": "2026-12-10T19:49:00+00:00"
     }
   },
   "stablecoins": {
     "source": "coingecko.com",
-    "as_of": "2026-12-10T01:04:38+00:00",
+    "as_of": "2026-12-10T19:48:59+00:00",
     "price": {
       "USDT": {
-        "USD": 0.999946,
-        "EUR": 0.918815,
+        "USD": 0.999501,
+        "EUR": 0.928648,
         "UAH": 45.19,
-        "RUB": 82.07
+        "RUB": 82.43
       },
       "USDC": {
-        "USD": 0.999986,
-        "EUR": 0.918851,
-        "UAH": 45.19,
-        "RUB": 82.07
+        "USD": 0.999689,
+        "EUR": 0.928823,
+        "UAH": 45.2,
+        "RUB": 82.45
       }
     },
     "stale": false,
-    "fetched_at": "2026-12-10T01:04:40+00:00"
+    "fetched_at": "2026-12-10T19:49:00+00:00"
   },
   "earn": [
     {
@@ -106,61 +106,61 @@
       "exchange": "binance",
       "coin": "USDT",
       "product": "flexible",
-      "base_apr": 1.2283,
-      "promo_apr": 4.2283,
+      "base_apr": 1.1688,
+      "promo_apr": 4.1688,
       "promo_limit": 800.0,
       "stale": false,
-      "fetched_at": "2026-12-10T01:04:40+00:00"
+      "fetched_at": "2026-12-10T19:49:00+00:00"
     },
     {
       "exchange": "binance",
       "coin": "USDC",
       "product": "flexible",
-      "base_apr": 1.588,
-      "promo_apr": 4.588,
+      "base_apr": 1.2573,
+      "promo_apr": 4.2573,
       "promo_limit": 5000.0,
       "stale": false,
-      "fetched_at": "2026-12-10T01:04:40+00:00"
+      "fetched_at": "2026-12-10T19:49:00+00:00"
     },
     {
       "exchange": "binance",
       "coin": "BTC",
       "product": "flexible",
-      "base_apr": 0.0345,
-      "promo_apr": 0.2845,
+      "base_apr": 0.0391,
+      "promo_apr": 0.2891,
       "promo_limit": 0.01,
       "stale": false,
-      "fetched_at": "2026-12-10T01:04:40+00:00"
+      "fetched_at": "2026-12-10T19:49:00+00:00"
     },
     {
       "exchange": "binance",
       "coin": "ETH",
       "product": "flexible",
-      "base_apr": 0.9791,
-      "promo_apr": 1.0791,
+      "base_apr": 0.9819,
+      "promo_apr": 1.0819,
       "promo_limit": 0.2,
       "stale": false,
-      "fetched_at": "2026-12-10T01:04:40+00:00"
+      "fetched_at": "2026-12-10T19:49:00+00:00"
     },
     {
       "exchange": "okx",
       "coin": "USDT",
       "product": "flexible",
-      "base_apr": 2.02,
+      "base_apr": 1.98,
       "promo_apr": null,
       "promo_limit": null,
       "stale": false,
-      "fetched_at": "2026-12-10T01:04:40+00:00"
+      "fetched_at": "2026-12-10T19:49:00+00:00"
     },
     {
       "exchange": "okx",
       "coin": "USDC",
       "product": "flexible",
-      "base_apr": 1.12,
+      "base_apr": 1.15,
       "promo_apr": null,
       "promo_limit": null,
       "stale": false,
-      "fetched_at": "2026-12-10T01:04:40+00:00"
+      "fetched_at": "2026-12-10T19:49:00+00:00"
     },
     {
       "exchange": "okx",
@@ -170,37 +170,37 @@
       "promo_apr": null,
       "promo_limit": null,
       "stale": false,
-      "fetched_at": "2026-12-10T01:04:40+00:00"
+      "fetched_at": "2026-12-10T19:49:00+00:00"
     },
     {
       "exchange": "okx",
       "coin": "ETH",
       "product": "flexible",
-      "base_apr": 0.78,
+      "base_apr": 0.79,
       "promo_apr": null,
       "promo_limit": null,
       "stale": false,
-      "fetched_at": "2026-12-10T01:04:40+00:00"
+      "fetched_at": "2026-12-10T19:49:00+00:00"
     },
     {
       "exchange": "bitget",
       "coin": "USDT",
       "product": "flexible",
-      "base_apr": 1.88,
-      "promo_apr": 9.88,
+      "base_apr": 1.87,
+      "promo_apr": 9.87,
       "promo_limit": 200.0,
       "stale": false,
-      "fetched_at": "2026-12-10T01:04:40+00:00"
+      "fetched_at": "2026-12-10T19:49:00+00:00"
     },
     {
       "exchange": "bitget",
       "coin": "USDC",
       "product": "flexible",
-      "base_apr": 2.47,
+      "base_apr": 2.53,
       "promo_apr": 6.0,
       "promo_limit": 300.0,
       "stale": false,
-      "fetched_at": "2026-12-10T01:04:40+00:00"
+      "fetched_at": "2026-12-10T19:49:00+00:00"
     },
     {
       "exchange": "bitget",
@@ -210,7 +210,7 @@
       "promo_apr": 1.88,
       "promo_limit": 0.003,
       "stale": false,
-      "fetched_at": "2026-12-10T01:04:40+00:00"
+      "fetched_at": "2026-12-10T19:49:00+00:00"
     },
     {
       "exchange": "bitget",
@@ -220,7 +220,7 @@
       "promo_apr": 6.66,
       "promo_limit": 0.1,
       "stale": false,
-      "fetched_at": "2026-12-10T01:04:40+00:00"
+      "fetched_at": "2026-12-10T19:49:00+00:00"
     }
   ],
   "stale": [
@@ -230,14 +230,10 @@
     "USD": {
       "source": "BLS CPI-U (api.bls.gov)",
       "measure": "CPI, к тому же месяцу прошлого года",
-      "period": "2026-09",
-      "yoy": 3.74,
-      "mom": 0.59,
+      "period": "2026-11",
+      "yoy": 3.68,
+      "mom": -0.44,
       "series": [
-        {
-          "period": "2025-09",
-          "yoy": 3.01
-        },
         {
           "period": "2025-11",
           "yoy": 2.74
@@ -281,10 +277,14 @@
         {
           "period": "2026-09",
           "yoy": 3.74
+        },
+        {
+          "period": "2026-11",
+          "yoy": 3.68
         }
       ],
       "stale": false,
-      "fetched_at": "2026-12-10T01:04:40+00:00"
+      "fetched_at": "2026-12-10T19:49:00+00:00"
     },
     "EUR": {
       "source": "Eurostat HICP (prc_hicp_minr)",
@@ -343,7 +343,7 @@
         }
       ],
       "stale": false,
-      "fetched_at": "2026-12-10T01:04:40+00:00"
+      "fetched_at": "2026-12-10T19:49:00+00:00"
     },
     "UAH": {
       "source": "IMF CPI (api.imf.org)",
@@ -402,17 +402,17 @@
         }
       ],
       "stale": false,
-      "fetched_at": "2026-12-10T01:04:40+00:00"
+      "fetched_at": "2026-12-10T19:49:00+00:00"
     },
     "UAH_core": {
       "source": "НБУ (bank.gov.ua)",
       "measure": "базовая инфляция, к тому же месяцу прошлого года",
-      "period": "2026-10",
-      "yoy": 9.7,
-      "mom": 1.4,
-      "ytd": 9.2,
+      "period": "2026-11",
+      "yoy": -99,
+      "mom": -99,
+      "ytd": -99,
       "stale": false,
-      "fetched_at": "2026-12-10T01:04:40+00:00"
+      "fetched_at": "2026-12-10T19:49:00+00:00"
     }
   },
   "matrix": {
@@ -452,7 +452,7 @@
       "yoy": 2.14
     },
     "stale": false,
-    "fetched_at": "2026-12-10T01:04:40+00:00"
+    "fetched_at": "2026-12-10T19:49:00+00:00"
   },
   "uah_deval": {
     "source": "НБУ (bank.gov.ua)",
@@ -464,19 +464,19 @@
     ],
     "pct": 6.58,
     "stale": false,
-    "fetched_at": "2026-12-10T01:04:40+00:00"
+    "fetched_at": "2026-12-10T19:49:00+00:00"
   },
   "inflation_strict": {
     "USD": {
       "yoy": 4.7,
-      "period": "2026-09",
+      "period": "2026-11",
       "basis": "потребители",
       "parts": {
-        "CPI": 3.74,
+        "CPI": 3.68,
         "потребители": 4.7,
         "рынок 5 лет": 2.14
       },
-      "source": "max(CPI 3.74, потребители 4.7, рынок 5 лет 2.14)",
+      "source": "max(CPI 3.68, потребители 4.7, рынок 5 лет 2.14)",
       "stale": false
     },
     "EUR": {
