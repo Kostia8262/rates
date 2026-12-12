@@ -375,3 +375,15 @@ date,exchange,coin,product,base_apr,promo_apr,promo_limit
 2026-12-11,okx,ETH,flexible,0.78,,
 2026-12-11,okx,USDC,flexible,1.36,,
 2026-12-11,okx,USDT,flexible,1.95,,
+2026-12-12,binance,BTC,flexible,0.0387,0.2887,0.01
+2026-12-12,binance,ETH,flexible,0.7518,0.8518,0.2
+2026-12-12,binance,USDC,flexible,1.3037,4.3037,5000.0
+2026-12-12,binance,USDT,flexible,1.1395,4.1395,200.0
+2026-12-12,bitget,BTC,flexible,0.12,1.88,0.003
+2026-12-12,bitget,ETH,flexible,1.3,6.66,0.1
+2026-12-12,bitget,USDC,flexible,2.5,6.0,300.0
+2026-12-12,bitget,USDT,flexible,1.77,9.77,200.0
+2026-12-12,okx,BTC,flexible,0.02,,
+2026-12-12,okx,ETH,flexible,0.78,,
+2026-12-12,okx,USDC,flexible,1.37,,
+2026-12-12,okx,USDT,flexible,1.95,,
